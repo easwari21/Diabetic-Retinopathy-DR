@@ -61,7 +61,7 @@ Detection Accuracy: 96.7%
 
 
 ## Results and Impact
-<!--Give the results and impact as shown below-->
+
 The Diabetic Retinopathy Detection System using CNN successfully identifies retinal abnormalities from fundus images with high accuracy. The model efficiently classifies images into different DR severity levels and detects early signs such as microaneurysms, hemorrhages, and exudates. The automated system reduces manual effort, minimizes diagnostic errors, and provides fast and reliable predictions, making it suitable for large-scale screening and clinical support.
 
 ## Articles published / References
